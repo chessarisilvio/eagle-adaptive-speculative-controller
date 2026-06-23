@@ -1,0 +1,14 @@
+# EAGLE Benchmark Results
+# Generated: 2026-06-01 12:18:52
+
+## Build Time
+- Build time: 4822ms
+
+## Unit Tests
+- Status: PASSED
+- Time: 2355ms
+
+## State Transition Stress Test
+- Hysteresis test: completed (10022ms)
+- Warmup test: completed (5014ms)
+

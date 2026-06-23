@@ -1,0 +1,10 @@
+# Worker AI artifacts
+PROGRESS.md
+worker-log.txt
+TASK.md
+
+# Build artifacts
+build/
+*.log
+eagle-controller
+eagle-tests

@@ -1,0 +1,10 @@
+{
+    "state": "CRITICAL",
+    "timestamp": 1781045372,
+    "params": {
+        "num_draft": 2,
+        "acceptance_threshold": 0.850000,
+        "draft_min_tokens": 1,
+        "max_tokens": 64
+    }
+}

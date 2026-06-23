@@ -1,0 +1,53 @@
+{
+    "server_url": "http://127.0.0.1:8090",
+    "poll_interval_ms": 2000,
+    "gpu_index": 0,
+
+    "temp_warning_c": 75.0,
+    "temp_critical_c": 85.0,
+    "vram_warning_pct": 95.0,
+    "power_limit_w": 130.0,
+
+    "states": {
+        "NORMAL": {
+            "num_draft": 8,
+            "acceptance_threshold": 0.5,
+            "draft_min_tokens": 3,
+            "max_tokens": 256
+        },
+        "STRESS": {
+            "num_draft": 4,
+            "acceptance_threshold": 0.7,
+            "draft_min_tokens": 2,
+            "max_tokens": 128
+        },
+        "IDLE": {
+            "num_draft": 16,
+            "acceptance_threshold": 0.3,
+            "draft_min_tokens": 5,
+            "max_tokens": 512
+        },
+        "CRITICAL": {
+            "num_draft": 2,
+            "acceptance_threshold": 0.85,
+            "draft_min_tokens": 1,
+            "max_tokens": 64
+        }
+    },
+
+    "pid": {
+        "kp": 0.15,
+        "ki": 0.02,
+        "kd": 0.01,
+        "setpoint": 42.0
+    },
+
+    "hysteresis_pct": 5.0,
+    "cooldown_steps": 3,
+    "warmup_steps": 10,
+    "num_samples": 100,
+    "demo_duration_s": 60,
+
+    "log_file": "eagle-controller.log",
+    "output_file": "eagle_params.json"
+}
